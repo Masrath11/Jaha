@@ -1,4 +1,4 @@
-var age = 17;
+var age = 23;
 var totalSeats = 100;
 var bookedSeats = 60;
 function checkAge() {
